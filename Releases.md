@@ -9,3 +9,4 @@ List of releases of Purify for each packaging system and the person of contact:
 | Brew | | | |
 | Chocolately | | | |
 | Docker | |||
+| Conda ||||
