@@ -14,9 +14,9 @@ template <class T>
                             const t_uint Ju = 4, const t_uint Jv = 4,
                             const std::string &ft_plan = "measure", const bool w_term = false,
                             const t_real &energy_chirp_fraction = 1,
-                            const t_real &energy_kernel_fraction = 1) {
+                            const t_real &energy_kernel_fraction = 1);
 ```
-### Output
+
 The returned object is a `sopt::LinearTransform<T>` operator. This represents a matrix of dimensions `(M, N)`, where `N = imsizey * imsizex` is the size of the image vector and `M = uv_vis_input.u.size()` is the size of the measurements vector. Typically, `T = Vector<t_complex>`, and the operator can be applied to `Vector<t_complex>`
 
 ```c++
@@ -38,7 +38,7 @@ The `uv_vis_input.weights` are the weights applied to each measurement. This wou
 
 `imsizey` and `imsizex` are the height and width of the model image in pixels.
 
-`cell_y` and `cell_x` are the height and width of a pixel in arcseconds. This is only important if `w_term = true` or if `uv_vis_input.units = lambda`.
+`cell_y` and `cell_x` are the height and width of a pixel in arcseconds. This is only important if `w_term = true` or if `uv_vis_input.units = lambda`. If they are 0, then an automatic value can be calculated from the maximum `(u,v)` vector.
 
 `oversample_ratio` is the ratio to zero pad the image before the FFT, to increase interpolation accuracy.
 
