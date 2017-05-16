@@ -57,3 +57,33 @@ The `uv_vis_input.weights` are the weights applied to each measurement. This wou
 `energy_chirp_fraction` only applies when `w_term = true`, and should speed up computation. It says how much energy the `w_term` correction should keep.
 
 `energy_kernel_fraction` only applies when `w_term = true`, and should speed up computation. It says how much energy the final kernel should keep after applying the `w_term` correction.
+### MPI variations of the Measurement Operator
+```c++
+template <class T>
+    sopt::LinearTransform<T>
+    init_degrid_operator_2d(const sopt::mpi::Communicator &comm,
+                            const utilities::vis_params &uv_vis_input, const t_uint &imsizey,
+                            const t_uint &imsizex, const t_real &cell_x, const t_real &cell_y,
+                            const t_real &oversample_ratio = 2, const t_uint &power_iters = 100,
+                            const t_real &power_tol = 1e-4, const std::string &kernel = "kb",
+                            const t_uint Ju = 4, const t_uint Jv = 4,
+                            const std::string &ft_plan = "measure", const bool w_term = false,
+                            const t_real &energy_chirp_fraction = 1,
+                            const t_real &energy_kernel_fraction = 1);
+```
+This is the same as the non-MPI measurement operator, but the adjoint will perform an `comm.all_sum_all` of the output image. This means the image is distributed. This is used in Algorithm 3.
+
+```c++
+template <class T>
+    sopt::LinearTransform<T>
+    init_degrid_operator_2d_mpi(const sopt::mpi::Communicator &comm,
+                            const utilities::vis_params &uv_vis_input, const t_uint &imsizey,
+                            const t_uint &imsizex, const t_real &cell_x, const t_real &cell_y,
+                            const t_real &oversample_ratio = 2, const t_uint &power_iters = 100,
+                            const t_real &power_tol = 1e-4, const std::string &kernel = "kb",
+                            const t_uint Ju = 4, const t_uint Jv = 4,
+                            const std::string &ft_plan = "measure", const bool w_term = false,
+                            const t_real &energy_chirp_fraction = 1,
+                            const t_real &energy_kernel_fraction = 1);
+```
+This has a different structure from the non-MPI measurement operator. The FFT is performed on the root node, then the FFT grid is scattered to nodes for interpolation to their measurements. The adjoint will interpolate onto the FT grid on each node, then the grids are gathered to the root node. The grid is then IFFT'd, and broadcast to all other nodes. This means the image is distributed, as well as parts of the FT grid. This is used in Algorithm 1.
