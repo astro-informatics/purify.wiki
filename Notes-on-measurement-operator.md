@@ -105,5 +105,5 @@ const auto y = measure_op * x;
 const auto y_indirect = Vector<t_complex>::Random(uv_vis_input.u.size());
 const auto x_indirect = measure_op.adjoint() * y_indirect;
 ```
-
+The MPI versions of the ArrayFire measurement operator also work the same way, in that the MPI communicator needs to be added as an input.
 
