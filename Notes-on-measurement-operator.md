@@ -5,7 +5,7 @@ The measurement operator maps between the model of the sky and what the telescop
 ## The code
 Can be found in `cpp/purify/operators.h`. The ArrayFire versions can be found in `cpp/purify/operators_gpu.h`.
 
-###Serial version
+### Serial version
 ```c++
 template <class T>
     sopt::LinearTransform<T>
