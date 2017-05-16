@@ -93,7 +93,7 @@ template <class T>
 This has a different structure from the non-MPI measurement operator. The FFT is performed on the root node, then the FFT grid is scattered to nodes for interpolation to their measurements. The adjoint will interpolate onto the FT grid on each node, then the grids are gathered to the root node. The grid is then IFFT'd, and broadcast to all other nodes. This means the image is distributed, as well as parts of the FT grid. This is used in Algorithm 1.
 
 ### GPU variation
-The inputs to the GPU versions are the same, however, there is no `ft_plan` since ArrayFire is used to do the FFT not FFTW. The functions can be found in the namespace ``purify::gpu::measurementoperator`. The output is used in exactly the same way. For example,
+The inputs to the GPU versions are the same, however, there is no `ft_plan` since ArrayFire is used to do the FFT not FFTW. The functions can be found in the namespace `purify::gpu::measurementoperator`. The output is used in exactly the same way. For example,
 
 ```c++
 
