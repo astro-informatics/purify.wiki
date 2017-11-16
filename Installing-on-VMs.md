@@ -8,14 +8,14 @@ On a Ubuntu Xenial VM:
 5. `Apt-get install libeigen3-dev`
 6. `Apt-get install libspdlog-dev`
 7. Install cfitsio:
-    1. cd /usr/local/src/
-    2. wget ftp://heasarc.gsfc.nasa.gov/software/fitsio/c/cfitsio3270.tar.gz -O cfitsio3270.tar.gz
-    3. tar zxvf cfitsio3270.tar.gz
-    4. cd cfitsio
-    5. ./configure --prefix=/usr
-    6. make
-    7. make install
-    8. make clean
+    1. `cd /usr/local/src/`
+    2. `wget ftp://heasarc.gsfc.nasa.gov/software/fitsio/c/cfitsio3270.tar.gz -O cfitsio3270.tar.gz`
+    3. `tar zxvf cfitsio3270.tar.gz`
+    4. `cd cfitsio`
+    5. `./configure --prefix=/usr
+    6. `make`
+    7. `make install`
+    8. `make clean`
 8. apt-get install libyaml-cpp-dev
 9. apt-get install libccfits-dev
 10. Added these lines at the top of the CMakeLists.txt
