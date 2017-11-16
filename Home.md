@@ -4,4 +4,5 @@ Welcome to the purify wiki!
 * [[Operators in the measurement operator]]
 * [[Releases]]
 * [[Notes on the MPI benchmarks of the wavelet operator]]
+* [[Notes on the serial benchmarks of the wavelet operator]]
 * [[Installing on VMs]]
