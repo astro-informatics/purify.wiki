@@ -12,7 +12,7 @@ On a Ubuntu Xenial VM:
     2. `wget ftp://heasarc.gsfc.nasa.gov/software/fitsio/c/cfitsio3270.tar.gz -O cfitsio3270.tar.gz`
     3. `tar zxvf cfitsio3270.tar.gz`
     4. `cd cfitsio`
-    5. `./configure --prefix=/usr
+    5. `./configure --prefix=/usr`
     6. `make`
     7. `make install`
     8. `make clean`
