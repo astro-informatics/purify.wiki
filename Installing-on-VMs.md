@@ -44,3 +44,35 @@ Here are the steps I followed in my attempts to install sopt and purify on vario
 14. `pacman -Sy ccfits`
 15. `pacman -Sy yaml-cpp`
 
+# Natively on OSX
+
+Reinstall OSX
+1. `brew install make`
+2. `brew install gcc`
+3. `brew install libtiff`
+4. `brew install open-mpi`
+5. `brew install ccfits`
+6. `brew install boots`
+7. `brew install spdlog`
+8. `pip install casacore`
+9. Create BICO
+10. `git clone` sopt from astro-informatics
+11. `git clone` GreatCMakeCookOff and make changes below
+12. Build sopt
+13. `git clone` purify from astro-informatics 
+
+For working on purify benchmarks only
+1. In GreatCMakeCookOff/modules/LookUpGBenchmark.cmake change:
+    1. -    GIT_REPOSITORY https://github.com/mdavezac/benchmark.git
+    2. +    GIT_REPOSITORY https://github.com/google/benchmark.git
+2. In purify/CMakeLists.txt set the following:
+    1. option(tests          “Enable testing”                                  off)
+    2. option(examples       “Compile examples”                                off)
+    3. option(benchmarks     “Enable benchmarking”                             on)
+    4. option(data           “Download measurement set for testing”            off)
+    5. option(openmp         “Enable OpenMP”                                   on)
+    6. option(logging        “Enable logging”                                  on)
+    7. option(dompi          “Enable MPI”                                      on)
+    8. option(doaf           “Enable ArrayFire”                                off)
+    9. option(docasa         “Enable CASA”                                     on) 
+
