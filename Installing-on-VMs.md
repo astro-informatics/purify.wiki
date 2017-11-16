@@ -1,12 +1,12 @@
 Here are the steps I followed in my attempts to install sopt and purify on various machines and OSes. They shouldn't be taken as strict guidelines but more as indications of what has worked or not. 
 
 On a Ubuntu Xenial VM:
-1. Apt-get install cmake
-2. Apt-get install fftw3
-3. Apt-get install libtiff5
-4. Apt-get Install mpi
-5. Apt-get install libeigen3-dev
-6. Apt-get install libspdlog-dev
+1. `Apt-get install cmake`
+2. `Apt-get install fftw3`
+3. `Apt-get install libtiff5`
+4. `Apt-get install mpi`
+5. `Apt-get install libeigen3-dev`
+6. `Apt-get install libspdlog-dev`
 7. Install cfitsio:
     1. cd /usr/local/src/
     2. wget ftp://heasarc.gsfc.nasa.gov/software/fitsio/c/cfitsio3270.tar.gz -O cfitsio3270.tar.gz
