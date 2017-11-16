@@ -28,19 +28,19 @@ Here are the steps I followed in my attempts to install sopt and purify on vario
 11. `apt-get install libboost-dev`
 
 # Install on ArchLinux VM
-1. Pacman -Sy cmake
-2. Pacman -Sy make
-3. Pacman -Sy emacs
-4. Pacman -Sy git
-5. Pacman -Sy pkgconfig
-6. Pacman -Sy gcc
-7. Pacman -Sy libtiff
-8. Pacman -Sy boost
-9. Pacman -Sy eigen
-10. Pacman -Sy fftw
-11. Pacman -Sy llvm
-12. Pacman -Sy openmpi
-13. Pacman -Sy cfitsio
-14. Pacman -Sy ccfits
-15. pacman -Sy yaml-cpp
+1. `pacman -Sy cmake`
+2. `pacman -Sy make`
+3. `pacman -Sy emacs`
+4. `pacman -Sy git`
+5. `pacman -Sy pkgconfig`
+6. `pacman -Sy gcc`
+7. `pacman -Sy libtiff`
+8. `pacman -Sy boost`
+9. `pacman -Sy eigen`
+10. `pacman -Sy fftw`
+11. `pacman -Sy llvm`
+12. `pacman -Sy openmpi`
+13. `pacman -Sy cfitsio`
+14. `pacman -Sy ccfits`
+15. `pacman -Sy yaml-cpp`
 
