@@ -1,6 +1,6 @@
 Here are the steps I followed in my attempts to install sopt and purify on various machines and OSes. They shouldn't be taken as strict guidelines but more as indications of what has worked or not. 
 
-On a Ubuntu Xenial VM:
+#On a Ubuntu Xenial VM:
 1. `apt-get install cmake`
 2. `apt-get install fftw3`
 3. `apt-get install libtiff5`
