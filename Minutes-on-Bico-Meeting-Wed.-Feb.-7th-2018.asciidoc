@@ -2,12 +2,12 @@
 
 # Attendees:
 * UCL MSSL:
-    + Jason McEwen
-    + Luke 
+    - Jason McEwen
+    - Luke 
 * UCL-RSDG:
-    + David Perez-Suarez
-    + Ilektra Christidi
-    + Roland Guichard
+    - David Perez-Suarez
+    - Ilektra Christidi
+    - Roland Guichard
 
 # Agenda:
 * Wavelet operator benchmark
