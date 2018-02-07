@@ -1,0 +1,25 @@
+# Minutes on Bico Meeting 07/02/20178
+
+# Attendees:
+* UCL MSSL:
+    * Jason McEwen
+    * Luke 
+* UCL-RSDG:
+    * David Perez-Suarez
+    * Ilektra Christidi
+    * Roland Guichard
+
+# Agenda:
+* Wavelet operator benchmark
+* Algorithm benchmark
+* FFTW
+
+# Actions agreed: 
+
+* Rerun the WLO benchmarks reverting Luke latest's changes on Legion
+* Rerun the WLO benchmarks on VM with gnu and David's Jenkins configuration (for which the benchmarks run through)
+* Merge Luke's FFTW changes asap
+* Rerun the full algorithm benchmarks for 80M visibilities ? If impossible 50 M?
+
+# Next meeting:
+* Wed Dec. 6th, 2017 10am - 11am tbc
