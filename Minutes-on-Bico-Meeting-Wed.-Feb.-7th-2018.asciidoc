@@ -16,7 +16,8 @@
 
 # Actions agreed: 
 
-* Rerun the WLO benchmarks reverting Luke latest's changes on Legion
+* Rerun the WLO benchmarks reverting Luke latest's changes on Legion https://github.com/astro-informatics/sopt/commit/df7725e4db91499046bc70c41f8edeebd9d592a6
+* Run WLO unit tests https://github.com/astro-informatics/sopt/blob/development/cpp/tests/mpi_wavelets.cc
 * Rerun the WLO benchmarks on VM with gnu and David's Jenkins configuration (for which the benchmarks run through)
 * Merge Luke's FFTW changes asap
 * Rerun the full algorithm benchmarks for 80M visibilities ? If impossible 50 M?
