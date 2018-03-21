@@ -22,4 +22,4 @@
 
 # Next meeting:
 * Wed Apr. 18th, 2018 10am - 11am tbc
-* Luke visiting for a day or two on the week of the 16th of April.
+* Luke visiting for a day or two on the week of the 9th of April.
