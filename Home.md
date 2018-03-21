@@ -8,3 +8,4 @@ Welcome to the purify wiki!
 * [[Installing on VMs]]
 * [[Minutes on Bico Meeting Wed. Feb. 7th 2018]]
 * [[Minutes on Bico Meeting Wed. Feb. 21st 2018]]
+* [[Minutes on Bico Meeting Wed. Mar. 21st 2018]]
