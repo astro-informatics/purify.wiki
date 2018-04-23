@@ -10,3 +10,4 @@ Welcome to the purify wiki!
 * [[Minutes on Bico Meeting Wed. Feb. 21st 2018]]
 * [[Minutes on Bico Meeting Wed. Mar. 21st 2018]]
 * [[Minutes on Bico Meeting Fri. Apr. 13th 2018]]
+* [[Minutes on Bico Meeting Mon. Apr. 23th 2018]]
