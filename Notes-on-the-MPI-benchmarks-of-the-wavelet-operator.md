@@ -1,5 +1,5 @@
 # First MPI benchmark
-
+```
 Using environment: intel
 Running on 16 slots:
     1 MPI tasks
@@ -61,10 +61,11 @@ Benchmark                                                                       
 [m[0;32mwavelet_operator_constructor_mpi/1048576/repeats:10/manual_time_median [m[0;33m         0 ms          0 ms [m[0;36m     28508[m
 [m[0;32mwavelet_operator_constructor_mpi/1048576/repeats:10/manual_time_stddev [m[0;33m         0 ms          0 ms [m[0;36m     28508[m
 [m
-
+```
 As you can see it's not MPI ! (Only one process)
 
 # Second MPI run
+```
 Using environment: intel
 Running on 16 slots:
     1 MPI tasks
@@ -120,11 +121,11 @@ Benchmark                                                                     Ti
 [m[0;32mWaveletOperatorMPIFixture/Apply/8192/repeats:10/manual_time_median   [m[0;33m     33980 ms       7999 ms [m[0;36m         1[m
 [m[0;32mWaveletOperatorMPIFixture/Apply/8192/repeats:10/manual_time_stddev   [m[0;33m       965 ms        806 ms [m[0;36m         1[m
 [m
-
+```
 Same conclusion.
 
 # Third MPI run 
-
+```
 Using environment: intel
 Running on 16 slots:
     1 MPI tasks
@@ -180,3 +181,4 @@ Benchmark                                                                     Ti
 [m[0;32mWaveletOperatorMPIFixture/Apply/8192/repeats:10/manual_time_median   [m[0;33m     70461 ms      40579 ms [m[0;36m         1[m
 [m[0;32mWaveletOperatorMPIFixture/Apply/8192/repeats:10/manual_time_stddev   [m[0;33m     20095 ms      19103 ms [m[0;36m         1[m
 [m
+```
