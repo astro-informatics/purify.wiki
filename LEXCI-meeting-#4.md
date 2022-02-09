@@ -1,6 +1,6 @@
 -- 11th - 12th July: Excalibur program event
 
-   This is a unperson event at Met Office (Exeter) and is open to all project members
+   This is a in-person event at Met Office (Exeter) and is open to all project members
 
    Program board still undecided on what will go onion programme workshop.
 
