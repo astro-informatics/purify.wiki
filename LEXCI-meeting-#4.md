@@ -2,7 +2,7 @@
 
    This is a in-person event at Met Office (Exeter) and is open to all project members
 
-   Program board still undecided on what will go onion programme workshop.
+   Program board still undecided on what will go on in the programme workshop.
 
    K.E's to advise what these workshops would look like.
 
