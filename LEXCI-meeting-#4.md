@@ -18,9 +18,23 @@
 
    A poster session is also been put forward - but it needs to work on a virtual space as well.
 
+
+
+
+
+
+
 -- Workshop at RSE con: 5th September (Newcastle)
+
    Programme Chair: Mark Turner
+
    cost of workshop will be split between projects (~£500 each)
+
    This workshop will be open to all Research Software Engineers not just the Excalibur project
+
+
+
+
+
    
 -- Projects all agree that it is hard to find post-docs at the moment (stated by Simon Macintosh-Smith)
